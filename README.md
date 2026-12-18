@@ -1,102 +1,73 @@
-<h1 align="center">Federico Ramos</h1>
+# Federico Ramos
 
-<p align="center">
-<b>Automatización con IA · Análisis de Datos</b><br>
-Montevideo, Uruguay 🇺🇾
-</p>
+**Analista de datos · Automatización con Python e IA**
 
-<p align="center">
-<a href="https://www.linkedin.com/in/federico-ramos-904024281"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:federicoramos6767@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+Montevideo, Uruguay · Abierto a oportunidades de análisis de datos y automatización, remotas o en Uruguay.
 
----
+[LinkedIn](https://www.linkedin.com/in/federico-ramos-904024281) · [Email](mailto:federicoramos6767@gmail.com)
 
-Diseño y construyo sistemas que hacen solos el trabajo repetitivo: leen fuentes, verifican, deciden y
-publican. Los armo con **Python, n8n y APIs de modelos de lenguaje**, bajo una regla fija —
-**el modelo propone y el código verifica** — y sobre herramientas libres o de capa gratuita, para que
-operarlos no dependa de un presupuesto.
+Transformo datos y tareas repetitivas en herramientas para decidir: análisis de fuentes públicas, calculadoras y procesos que recolectan, filtran y publican información. Trabajo con Python y APIs de modelos de lenguaje; separo las reglas del código de las sugerencias del modelo y documento qué se puede concluir y qué no.
 
-Vengo del análisis de datos, y eso define cómo mido: lo que automatizo tiene que ser reproducible y
-auditable, no una caja negra que acierta a veces. Abierto a posiciones de **automatización con IA** o
-**Data Analyst**, remotas o en Uruguay.
+## Proyectos seleccionados
 
-## Proyectos
+### 1. [Cotizar con margen — compras públicas de Uruguay](https://github.com/federicoramos67/cotizar-con-margen-uruguay)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**¿Conviene preparar una oferta si el precio de mercado no sostiene tu margen?**
 
-### [📡 Radar](https://github.com/federicoramos67/Radar-Mutuo)
-Brief editorial diario sobre IA que se publica solo. Lee 13 fuentes, agrupa las notas de un mismo
-hecho, **verifica por reglas** —fuente primaria o dos medios independientes—, puntúa con rúbrica
-antihype y redacta las piezas para redes. Corre en GitHub Actions a costo cero.
+Construí un análisis de adjudicaciones de ARCE y una calculadora Excel para contrastar precios históricos con el costo y el margen que ingresa el proveedor.
 
-`Python` `GitHub Actions` `GitHub Pages` `LLM`
-· [Edición de hoy →](https://federicoramos67.github.io/Radar-Mutuo/)
+- **Datos y método:** verificación de productos comparables, limpieza y evaluación temporal usando únicamente adjudicaciones publicadas antes del cierre de cada llamado.
+- **Resultado:** en 16 procesos de prueba, el error medio absoluto pasó de **UYU 21,92 a UYU 16,71 por resma** al incorporar volumen y recencia. Es evidencia de esa muestra, no una garantía de rentabilidad ni una probabilidad de ganar.
+- **Entrega:** resultados por proceso, metodología, pruebas y un Excel que se puede usar sin correr Python.
 
-</td>
-<td width="50%" valign="top">
+`Python` · `Pandas` · `Validación temporal` · `Excel`
 
-### [🏗️ Atlas](https://github.com/federicoramos67/AI-Project-Genesis)
-De una frase de negocio a especificación funcional, arquitectura y backlog priorizado. Pipeline de
-tres roles LLM con validación estructural entre etapas: si una etapa no devuelve un contrato válido,
-no avanza.
+[Ver metodología y resultados](https://github.com/federicoramos67/cotizar-con-margen-uruguay#readme) · [Descargar calculadora](https://github.com/federicoramos67/cotizar-con-margen-uruguay/raw/refs/heads/main/Cotizar-con-margen-ARCE.xlsx)
 
-`Python` `Pydantic` `LLM`
+### 2. [Radar Mutuo — automatización editorial con IA](https://github.com/federicoramos67/Radar-Mutuo)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**¿Qué novedades de IA merecen atención y con qué respaldo?**
 
-### [🧭 ContextForge](https://github.com/federicoramos67/Contextforge)
-Te dice qué archivos, ejemplos y restricciones darle a una IA *antes* de preguntarle. Corre en el
-navegador con reglas locales y tiene un modo IA opcional. Bilingüe EN/ES, con CI.
+Construí un proceso que recoge feeds, agrupa historias, aplica reglas de clasificación y genera un brief con fuentes, puntajes y advertencias. El modelo ayuda con la redacción; las piezas para redes quedan sujetas a revisión humana.
 
-`React` `Vite` `JavaScript`
-· [Demo en vivo →](https://federicoramos67.github.io/Contextforge/)
+- **Implementación:** pipeline en Python, manejo de fuentes caídas y modo de respaldo cuando el modelo no responde.
+- **Evidencia:** brief publicado, archivo de ediciones, salidas JSON y ejecuciones de GitHub Actions. La suite incluye **32 pruebas sin red**, con fuentes y modelo simulados.
+- **Límite:** las reglas de corroboración y los controles de redacción no sustituyen una revisión periodística ni garantizan exactitud.
 
-</td>
-<td width="50%" valign="top">
+`Python` · `APIs de LLM` · `GitHub Actions` · `GitHub Pages`
 
-### [🔍 Análisis PEP Uruguay](https://github.com/federicoramos67/Analisis-PEP-Uruguay)
-Análisis exploratorio de la lista pública de Personas Políticamente Expuestas, orientado a
-prevención de lavado de activos (Ley 19.574): limpieza, segmentación de riesgo y reporte ejecutivo.
+[Ver última edición publicada](https://federicoramos67.github.io/Radar-Mutuo/) · [Inspeccionar ejecuciones](https://github.com/federicoramos67/Radar-Mutuo/actions)
 
-`Python` `Pandas` `Seaborn` `Jupyter`
+### 3. [ContextForge — herramienta para preparar contexto de una IA](https://github.com/federicoramos67/Contextforge)
 
-</td>
-</tr>
-</table>
+**¿Qué archivos, ejemplos y restricciones conviene incluir antes de hacer una consulta?**
 
-**Otros trabajos de análisis**
+Desarrollé una aplicación web que recomienda contexto a partir de un prompt. Funciona con reglas locales en el navegador y ofrece un modo IA opcional, con sus propios requisitos de proveedor.
 
-- [Optimización de horarios de cobranza](https://github.com/federicoramos67/optimizacion_horarios_cobranzas) — recomienda franjas de contacto para gestión de mora. Se abre en Colab con un clic.
-- [Mercado laboral tech en LATAM](https://github.com/federicoramos67/mercado-laboral-tech-latam) — pipeline reproducible de análisis y visualización sobre datos sintéticos.
-- [Streaming analytics](https://github.com/federicoramos67/streaming-analytics-factory) — datasets de Netflix, Spotify y Twitch leídos desde el valor económico de cada plataforma.
+- **Implementación:** React y Vite, interfaz en español e inglés y separación entre lógica y presentación.
+- **Calidad:** pruebas de lógica y workflow de integración continua para revisión automática de código y build.
+- **Alcance:** demuestra desarrollo de una herramienta; no se presenta como una mejora medida de la calidad de todos los modelos.
+
+`React` · `JavaScript` · `Vite` · `Pruebas automatizadas`
+
+[Probar modo local en el navegador](https://federicoramos67.github.io/Contextforge/) · [Ver código y requisitos](https://github.com/federicoramos67/Contextforge#readme)
 
 ## Cómo trabajo
 
-- **Primero libre, después pago.** Agoto las alternativas open source y de capa gratuita antes de proponer una herramienta con costo; si la propongo, va con la justificación.
-- **La verificación va en el código, no en el prompt.** El modelo redacta y sugiere; las reglas duras deciden qué pasa y qué se descarta.
-- **Si hay que repetirlo, se automatiza.** Y queda documentado para que lo pueda correr otra persona.
+- **Resultados inspeccionables:** incluyo datos de entrada o su procedencia, método, salidas y limitaciones.
+- **Pruebas distintas de una corrida real:** identifico cuándo uso datos simulados y cuándo hay ejecución contra fuentes o proveedores.
+- **Reglas explícitas para automatizar:** documento validaciones, descartes y qué sucede si una dependencia falla.
+- **Herramientas libres primero:** priorizo software abierto y explico los requisitos, cuotas y costos de los servicios externos.
 
-## Stack
+## Herramientas
 
-| | |
-|---|---|
-| **IA y automatización** | APIs de LLM (Anthropic, Groq, Gemini) · n8n autoalojado · GitHub Actions · prompt engineering |
-| **Datos** | Python · Pandas · NumPy · SQL (PostgreSQL, MySQL) · Jupyter |
-| **Visualización** | Power BI · Matplotlib · Seaborn |
-| **Desarrollo** | Git · Bash · Linux · React · Vite |
+- **Aplicadas en estos proyectos:** Python, Pandas, NumPy, Matplotlib, Excel, APIs de LLM, GitHub Actions, Git, React y Vite.
+- **Formación y otras herramientas:** SQL (PostgreSQL/MySQL), Power BI, n8n, Bash y Linux.
 
 ## Formación
 
-- **UTEC** — Linux, Shell, Git y fundamentos de ingeniería *(en curso)*
-- **Analista de Datos Jr.** — Fundación Telefónica Movistar · UCU · INEFOP · 300 h · 2024–2025
-- **Power BI: Dashboards y Reportes** — Educantel / ANTEL · 25 h · 2025
+- **UTEC** — Linux, Shell, Git y fundamentos de ingeniería *(en curso)*.
+- **Analista de Datos Jr.** — Fundación Telefónica Movistar · UCU · INEFOP · 300 h · 2024–2025.
+- **Power BI: Dashboards y Reportes** — Educantel / ANTEL · 25 h · 2025.
 
-<p align="center">
-<sub>¿Tenés un proceso que se repite todas las semanas? Escribime y lo vemos.</sub>
-</p>
+¿Buscás a alguien que conecte análisis de datos con automatización? [Conversemos](mailto:federicoramos6767@gmail.com).
