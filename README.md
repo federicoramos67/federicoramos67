@@ -4,6 +4,16 @@
 
 [LinkedIn](https://www.linkedin.com/in/federico-ramos-904024281) · [Correo](mailto:federicoramos6767@gmail.com)
 
+## Uruguay en datos
+
+Una serie de estudios exploratorios con información oficial. Me interesa la transparencia y la prevención de delitos financieros; mi enfoque es transformar datos en explicaciones sencillas con Python, visualizaciones y apoyo de IA.
+
+| [Personas políticamente expuestas](https://github.com/federicoramos67/Analisis-PEP-Uruguay) | [Compras públicas y proveedores](https://github.com/federicoramos67/Compras-Publicas-Uruguay) |
+| :--- | :--- |
+| [![Cargos públicos y referencias de remuneración](https://raw.githubusercontent.com/federicoramos67/Analisis-PEP-Uruguay/main/assets/resumen-ejecutivo.png)](https://github.com/federicoramos67/Analisis-PEP-Uruguay) | [![Estado de los proveedores registrados](https://raw.githubusercontent.com/federicoramos67/Compras-Publicas-Uruguay/main/assets/01-rupe.png)](https://github.com/federicoramos67/Compras-Publicas-Uruguay) |
+| [Reportes de operaciones sospechosas](https://github.com/federicoramos67/Financial-Crime-Analytics-Uruguay) | [Comercio exterior](https://github.com/federicoramos67/Comercio-Exterior-Uruguay) |
+| [![Reportes y remisiones a Fiscalía](https://raw.githubusercontent.com/federicoramos67/Financial-Crime-Analytics-Uruguay/main/assets/01-reportes-remisiones.png)](https://github.com/federicoramos67/Financial-Crime-Analytics-Uruguay) | [![Principales productos exportados](https://raw.githubusercontent.com/federicoramos67/Comercio-Exterior-Uruguay/main/assets/02-productos.png)](https://github.com/federicoramos67/Comercio-Exterior-Uruguay) |
+
 ## Tres proyectos para explorar
 
 [![Cotizar con margen · DATOS ABIERTOS  /  EXCEL](./assets/proyecto-1.png)](https://github.com/federicoramos67/cotizar-con-margen-uruguay/raw/refs/heads/main/Cotizar-con-margen-ARCE.xlsx)
